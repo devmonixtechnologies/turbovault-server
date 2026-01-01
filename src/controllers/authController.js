@@ -1,3 +1,4 @@
+const bcrypt = require('bcrypt');
 const User = require('../models/User');
 const { encrypt } = require('../utils/encryption');
 const { formatUser } = require('../utils/transform');
